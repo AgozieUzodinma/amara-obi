@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a session | Amara Obi (demo)</title>
+    <meta
+      name="description"
+      content="A demo booking flow for a fictional coach. Nothing is booked, sent or stored. Demo concept by Em &amp; A Studios — fictional coach, not accepting bookings."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f7f2e9" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <p class="demo-bar">
+      <span class="demo-dot" aria-hidden="true"></span>Demo concept by Em &amp; A Studios — fictional coach, not accepting bookings
+    </p>
+    <header class="site-head" data-head>
+      <div class="wrap head-inner">
+        <a class="brand" href="index.html" aria-label="Amara Obi, home"
+          ><span class="logo"><span class="logo-name">Amara Obi</span><span class="logo-dot">.</span></span></a
+        >
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+          <ul>
+            <li style="--i: 0"><a href="about.html">About</a></li>
+            <li style="--i: 1"><a href="coaching.html">Coaching</a></li>
+            <li style="--i: 2"><a href="speaking.html">Speaking</a></li>
+            <li style="--i: 3"><a href="stories.html">Client stories</a></li>
+            <li style="--i: 4"><a href="journal.html">Journal</a></li>
+            <li style="--i: 5"><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-foot">
+            <a class="btn" href="book.html"
+              >Book a session<svg
+                class="icon arrow"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg
+            ></a>
+            <p>Demo concept by Em &amp; A Studios — fictional coach, not accepting bookings</p>
+          </div>
+        </nav>
+        <a class="btn small head-cta" href="book.html" aria-current="page"
+          >Work with me<svg
+            class="icon arrow"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+        ><button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" data-menu>
+          <span class="bars" aria-hidden="true"><i></i><i></i></span><span class="sr" data-menu-label>Menu</span>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <header class="page-head wrap book-head">
+        <div class="ph-text">
+          <p class="eyebrow enter" style="--e: 0">Book a session</p>
+          <h1 class="ph-title enter-lines">Find a time <em>that works.</em></h1>
+          <p class="ph-intro enter" style="--e: 3">Choose a session, pick an open time and add a few details. It takes about a minute.</p>
+        </div>
+        <p class="demo-callout enter" style="--e: 4">
+          <svg
+            class="icon"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M3 10h18M8 3v4M16 3v4" /></svg
+          ><span
+            ><strong>Demo concept by Em &amp; A Studios — fictional coach, not accepting bookings.</strong> This booking flow is a
+            demonstration: availability is made up, no appointment is created, and nothing you enter is sent or stored. Please use made-up
+            details.</span
+          >
+        </p>
+      </header>
+      <section class="booking wrap" data-booking aria-label="Booking demo">
+        <noscript
+          ><p class="demo-callout">
+            The booking demo needs JavaScript. You can still read about the sessions on the coaching page.
+          </p></noscript
+        >
+        <ol class="book-steps" data-steps aria-label="Booking steps">
+          <li data-mark><span class="bs-n">1</span><span class="bs-l">Session</span></li>
+          <li data-mark><span class="bs-n">2</span><span class="bs-l">Date &amp; time</span></li>
+          <li data-mark><span class="bs-n">3</span><span class="bs-l">Your details</span></li>
+          <li data-mark><span class="bs-n">4</span><span class="bs-l">Review</span></li>
+        </ol>
+        <div class="book-grid">
+          <form class="book-form" data-book-form novalidate>
+            <fieldset data-step>
+              <legend class="display-3">What would you like to book?</legend>
+              <div class="choice-grid" role="presentation">
+                <label class="choice"
+                  ><input
+                    type="radio"
+                    name="session"
+                    value="discovery"
+                    data-label="Discovery call"
+                    data-length="30 min"
+                    data-price="Free"
+                    data-mins="30"
+                    aria-describedby="session-err" /><span class="choice-body"
+                    ><span class="choice-title">Discovery call</span
+                    ><span class="choice-meta"
+                      ><span
+                        ><svg
+                          class="icon"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" /></svg
+                        >30 min</span
+                      ><span>Free</span></span
+                    ><span class="choice-note">A first conversation to see if we are a good fit.</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice"
+                  ><input
+                    type="radio"
+                    name="session"
+                    value="strategy-session"
+                    data-label="Strategy session"
+                    data-length="90 min"
+                    data-price="₦120,000 (sample)"
+                    data-mins="90" /><span class="choice-body"
+                    ><span class="choice-title">Strategy session</span
+                    ><span class="choice-meta"
+                      ><span
+                        ><svg
+                          class="icon"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" /></svg
+                        >90 min</span
+                      ><span>₦120,000 (sample)</span></span
+                    ><span class="choice-note">One focused session on a single business decision.</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice"
+                  ><input
+                    type="radio"
+                    name="session"
+                    value="leadership-intro"
+                    data-label="Leadership coaching intro"
+                    data-length="60 min"
+                    data-price="₦75,000 (sample)"
+                    data-mins="60" /><span class="choice-body"
+                    ><span class="choice-title">Leadership coaching intro</span
+                    ><span class="choice-meta"
+                      ><span
+                        ><svg
+                          class="icon"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" /></svg
+                        >60 min</span
+                      ><span>₦75,000 (sample)</span></span
+                    ><span class="choice-note">A first coaching session, credited if you continue.</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice"
+                  ><input
+                    type="radio"
+                    name="session"
+                    value="founder-intensive"
+                    data-label="Founder intensive"
+                    data-length="Half day"
+                    data-price="₦350,000 (sample)"
+                    data-mins="240" /><span class="choice-body"
+                    ><span class="choice-title">Founder intensive</span
+                    ><span class="choice-meta"
+                      ><span
+                        ><svg
+                          class="icon"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" /></svg
+                        >Half day</span
+                      ><span>₦350,000 (sample)</span></span
+                    ><span class="choice-note">Four hours to untangle the big questions.</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice"
+                  ><input
+                    type="radio"
+                    name="session"
+                    value="workshop-call"
+                    data-label="Workshop planning call"
+                    data-length="45 min"
+                    data-price="Free"
+                    data-mins="45" /><span class="choice-body"
+                    ><span class="choice-title">Workshop planning call</span
+                    ><span class="choice-meta"
+                      ><span
+                        ><svg
+                          class="icon"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" /></svg
+                        >45 min</span
+                      ><span>Free</span></span
+                    ><span class="choice-note">For teams and organisers planning a session.</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span
+                ></label>
+              </div>
+              <p class="err" id="session-err" data-error="session"></p>
+              <div class="step-nav">
+                <span></span
+                ><button class="btn" type="submit">
+                  Continue<svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+            <fieldset data-step hidden>
+              <legend class="display-3">How and when?</legend>
+              <h3 class="mini-h" id="fmt-h">How would you like to meet?</h3>
+              <div class="fmt-grid" role="radiogroup" aria-labelledby="fmt-h">
+                <label class="choice small"
+                  ><input type="radio" name="format" value="video" data-label="Video call" aria-describedby="format-err" /><span
+                    class="choice-body"
+                    ><span class="choice-title"
+                      ><svg
+                        class="icon"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <rect x="3" y="6" width="13" height="12" rx="2" />
+                        <path d="M16 10l5-3v10l-5-3" /></svg
+                      >Video call</span
+                    ><span class="choice-note">A link would be sent by email</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice small"
+                  ><input type="radio" name="format" value="studio" data-label="In person" /><span class="choice-body"
+                    ><span class="choice-title"
+                      ><svg
+                        class="icon"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" />
+                        <circle cx="12" cy="9" r="2.5" /></svg
+                      >In person</span
+                    ><span class="choice-note">[Studio placeholder], Lekki, Lagos</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span></label
+                ><label class="choice small"
+                  ><input type="radio" name="format" value="phone" data-label="Phone call" /><span class="choice-body"
+                    ><span class="choice-title"
+                      ><svg
+                        class="icon"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg
+                      >Phone call</span
+                    ><span class="choice-note">The coach would call you</span></span
+                  ><span class="tick" aria-hidden="true"
+                    ><svg
+                      class="icon"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span
+                ></label>
+              </div>
+              <p class="err" id="format-err" data-error="format"></p>
+              <h3 class="mini-h" id="day-h">Choose a day</h3>
+              <div class="days" role="radiogroup" aria-labelledby="day-h" data-days></div>
+              <p class="err" id="day-err" data-error="day"></p>
+              <h3 class="mini-h" id="time-h">Choose a time</h3>
+              <p class="hint" data-slot-note aria-live="polite"></p>
+              <div class="slots" role="radiogroup" aria-labelledby="time-h" data-slots></div>
+              <p class="err" id="time-err" data-error="time"></p>
+              <div class="step-nav">
+                <button class="btn ghost" type="button" data-back>
+                  <svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M19 12H5M11 6l-6 6 6 6" /></svg
+                  >Back</button
+                ><button class="btn" type="submit">
+                  Continue<svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+            <fieldset data-step hidden>
+              <legend class="display-3">A few details</legend>
+              <p class="demo-note">Demo form: please use made-up details. Nothing is sent or stored.</p>
+              <div class="row2">
+                <div class="field">
+                  <label for="b-name">Your name</label><input id="b-name" name="name" type="text" autocomplete="off" required />
+                  <p class="err" id="b-name-err" data-error="name"></p>
+                </div>
+                <div class="field">
+                  <label for="b-email">Email</label><input id="b-email" name="email" type="email" autocomplete="off" required />
+                  <p class="err" id="b-email-err" data-error="email"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="b-phone">Phone <span class="opt">(optional)</span></label
+                ><input id="b-phone" name="phone" type="tel" autocomplete="off" />
+                <p class="err" id="b-phone-err" data-error="phone"></p>
+              </div>
+              <div class="field">
+                <label for="b-focus">What would you like to focus on? <span class="opt">(optional)</span></label
+                ><textarea id="b-focus" name="focus" rows="4" maxlength="500"></textarea>
+              </div>
+              <label class="check"
+                ><input type="checkbox" name="consent" value="yes" aria-describedby="b-consent-err" /><span
+                  >I understand this is a demo: no session will be booked and my details will not be sent or saved.</span
+                ></label
+              >
+              <p class="err" id="b-consent-err" data-error="consent"></p>
+              <div class="step-nav">
+                <button class="btn ghost" type="button" data-back>
+                  <svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M19 12H5M11 6l-6 6 6 6" /></svg
+                  >Back</button
+                ><button class="btn" type="submit">
+                  Review booking<svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+            <fieldset data-step hidden>
+              <legend class="display-3">Check and confirm</legend>
+              <dl class="review">
+                <div>
+                  <dt>Session</dt>
+                  <dd data-sum="session"></dd>
+                  <button type="button" class="edit" data-edit="0">Change</button>
+                </div>
+                <div>
+                  <dt>Fee</dt>
+                  <dd data-sum="price"></dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd data-sum="format"></dd>
+                  <button type="button" class="edit" data-edit="1">Change</button>
+                </div>
+                <div>
+                  <dt>Date</dt>
+                  <dd data-sum="day"></dd>
+                </div>
+                <div>
+                  <dt>Time</dt>
+                  <dd data-sum="time"></dd>
+                </div>
+                <div>
+                  <dt>Name</dt>
+                  <dd data-sum="name"></dd>
+                  <button type="button" class="edit" data-edit="2">Change</button>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd data-sum="email"></dd>
+                </div>
+                <div>
+                  <dt>Phone</dt>
+                  <dd data-sum="phone" data-empty="Not given"></dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd data-sum="focus" data-empty="Not given"></dd>
+                </div>
+              </dl>
+              <p class="fine">
+                Sample policy: sessions can be moved free of charge up to 48 hours before. No payment is taken on this demo.
+              </p>
+              <div class="step-nav">
+                <button class="btn ghost" type="button" data-back>
+                  <svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M19 12H5M11 6l-6 6 6 6" /></svg
+                  >Back</button
+                ><button class="btn" type="submit">
+                  Confirm booking (demo)<svg
+                    class="icon arrow"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 12.5l4.5 4.5L19 7.5" />
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+          </form>
+          <aside class="book-side" aria-label="Your selection">
+            <div class="side-card">
+              <p class="mini-h">Your selection</p>
+              <dl>
+                <div>
+                  <dt>Session</dt>
+                  <dd data-sum="session" data-empty="Not chosen yet"></dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd data-sum="format" data-empty="Not chosen yet"></dd>
+                </div>
+                <div>
+                  <dt>Date</dt>
+                  <dd data-sum="day" data-empty="Not chosen yet"></dd>
+                </div>
+                <div>
+                  <dt>Time</dt>
+                  <dd data-sum="time" data-empty="Not chosen yet"></dd>
+                </div>
+              </dl>
+              <p class="fine">All times are West Africa Time (WAT). Availability is sample data.</p>
+            </div>
+            <figure class="side-photo">
+              <img
+                src="duo-laptop.webp"
+                alt="Two women looking at a laptop together"
+                loading="lazy"
+                style="object-position: 50% 35%"
+                decoding="async"
+                width="1800"
+                height="1200"
+              />
+            </figure>
+          </aside>
+        </div>
+        <div class="book-done" data-done hidden>
+          <span class="confirm-mark"
+            ><svg
+              class="icon"
+              width="30"
+              height="30"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5" /></svg
+          ></span>
+          <p class="eyebrow">Demo booking reference <strong data-ref></strong></p>
+          <h2 class="display-2">Thank you, <span data-fill="first"></span>. Your session would now be booked.</h2>
+          <dl class="review compact">
+            <div>
+              <dt>Session</dt>
+              <dd data-sum="session"></dd>
+            </div>
+            <div>
+              <dt>Format</dt>
+              <dd data-sum="format"></dd>
+            </div>
+            <div>
+              <dt>Date</dt>
+              <dd data-sum="day"></dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd data-sum="time"></dd>
+            </div>
+          </dl>
+          <p>
+            In a live version you would receive a confirmation email and calendar invite.
+            <strong>Because this is a demo, nothing was booked, sent or saved</strong>, and the details you typed have been cleared.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn ghost" data-restart>Try another booking</button
+            ><a class="text-link" href="journal.html"
+              >Read the journal while you wait<svg
+                class="icon arrow"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-top">
+          <p class="foot-big">
+            <a href="book.html"
+              >Work with me<svg
+                class="icon arrow"
+                width="44"
+                height="44"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg
+            ></a>
+          </p>
+          <p class="foot-line">Clear strategy and steady leadership for Nigerian founders, leaders and teams.</p>
+        </div>
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a class="brand" href="index.html" aria-label="Amara Obi, home"
+              ><span class="logo"><span class="logo-name">Amara Obi</span><span class="logo-dot">.</span></span></a
+            >
+            <p>Business strategist &amp; leadership coach · Lagos, Nigeria</p>
+            <p class="foot-note">
+              Amara Obi is a placeholder name for a fictional coach. Credentials, clients, stories and events on this site are fictional.
+            </p>
+          </div>
+          <nav aria-label="Footer: Work with me">
+            <h2 class="foot-h">Work with me</h2>
+            <ul>
+              <li><a href="coaching.html#strategy">Business strategy</a></li>
+              <li><a href="coaching.html#leadership">Leadership coaching</a></li>
+              <li><a href="coaching.html#founders">Founder support</a></li>
+              <li><a href="speaking.html">Speaking &amp; workshops</a></li>
+              <li><a href="book.html">Book a session</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Footer: Explore">
+            <h2 class="foot-h">Explore</h2>
+            <ul>
+              <li><a href="about.html">About Amara</a></li>
+              <li><a href="stories.html">Client stories</a></li>
+              <li><a href="journal.html">Journal</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="contact.html#faq">Questions</a></li>
+            </ul>
+          </nav>
+          <div class="foot-contact">
+            <h2 class="foot-h">Contact (placeholder)</h2>
+            <address>
+              <span
+                ><svg
+                  class="icon"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" /></svg
+                >hello@amaraobi.example</span
+              ><span
+                ><svg
+                  class="icon"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg
+                >+234 800 000 0000</span
+              ><span
+                ><svg
+                  class="icon"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" />
+                  <circle cx="12" cy="9" r="2.5" /></svg
+                >[Studio address placeholder], Lekki Phase 1, Lagos</span
+              >
+            </address>
+            <ul class="socials" aria-label="Social media (placeholders, no links yet)">
+              <li>
+                <span title="LinkedIn (placeholder)"><span aria-hidden="true">in</span><span class="sr">LinkedIn (placeholder)</span></span>
+              </li>
+              <li>
+                <span title="Instagram (placeholder)"
+                  ><span aria-hidden="true">ig</span><span class="sr">Instagram (placeholder)</span></span
+                >
+              </li>
+              <li>
+                <span title="YouTube (placeholder)"><span aria-hidden="true">yt</span><span class="sr">YouTube (placeholder)</span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-demo">
+          <p><strong>Demo concept by Em &amp; A Studios — fictional coach, not accepting bookings</strong></p>
+          <p>
+            This is a website template. The coach, credentials, client stories, results, events and contact details are placeholders and do
+            not describe real people or businesses. Booking and contact forms work only as a demonstration: nothing you enter is sent or
+            stored.
+          </p>
+        </div>
+        <div class="foot-bottom">
+          <p>© <span data-year>2026</span> Em & A Studios. Template content for demonstration.</p>
+          <p>Photos from Unsplash, of stock models.</p>
+        </div>
+      </div>
+    </footer>
+    <div class="chat" data-chat>
+      <section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden>
+        <div class="chat-head">
+          <span class="chat-mark" aria-hidden="true">A.</span>
+          <div>
+            <h2 id="chat-h">Ask the studio</h2>
+            <p>Scripted demo assistant</p>
+          </div>
+          <button type="button" class="chat-reset" data-chat-reset>Start again</button
+          ><button type="button" class="chat-x" aria-label="Close chat" data-chat-close>
+            <svg
+              class="icon"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+        <div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div>
+        <div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div>
+        <form data-chat-form>
+          <label class="sr" for="chat-q">Ask about coaching, speaking or booking</label
+          ><input id="chat-q" type="text" maxlength="200" placeholder="Ask about coaching, fees, booking…" autocomplete="off" /><button
+            type="submit"
+            aria-label="Send"
+          >
+            <svg
+              class="icon"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M12 19V5M6 11l6-6 6 6" />
+            </svg>
+          </button>
+        </form>
+        <p class="chat-note">Demo assistant: answers come from this site. Nothing you type is sent anywhere.</p>
+      </section>
+      <button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open>
+        <svg
+          class="icon"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M4 5h16v11H9l-5 4z" /></svg
+        ><span>Ask a question</span></button
+      ><template data-chat-parts
+        ><a href="coaching.html#strategy" data-link="svc:strategy">Business strategy</a
+        ><a href="coaching.html#leadership" data-link="svc:leadership">Leadership coaching</a
+        ><a href="coaching.html#founders" data-link="svc:founders">Founder support</a
+        ><a href="coaching.html#workshops" data-link="svc:workshops">Workshops &amp; speaking</a
+        ><a href="journal-strategy-on-one-page.html" data-link="post:strategy-on-one-page">Your strategy should fit on one page</a
+        ><a href="journal-leading-former-peers.html" data-link="post:leading-former-peers">Leading the team you used to be part of</a
+        ><a href="journal-founder-fatigue.html" data-link="post:founder-fatigue">Founder fatigue is a design problem</a
+        ><a href="journal-quarterly-reviews.html" data-link="post:quarterly-reviews">How to run a quarterly review people do not dread</a
+        ><a href="journal-delegation.html" data-link="post:delegation">Delegation is not dumping</a
+        ><a href="journal-what-a-good-workshop-leaves-behind.html" data-link="post:what-a-good-workshop-leaves-behind"
+          >What a good workshop leaves behind</a
+        ><a href="book.html" data-link="book">Book a session</a
+        ><a href="book.html?session=discovery" data-link="discovery">Book a discovery call</a
+        ><a href="coaching.html" data-link="coaching">Coaching services</a
+        ><a href="speaking.html" data-link="speaking">Speaking &amp; workshops</a
+        ><a href="stories.html" data-link="stories">Client stories</a><a href="journal.html" data-link="journal">Read the journal</a
+        ><a href="about.html" data-link="about">About Amara</a><a href="contact.html" data-link="contact">Contact</a
+        ><a href="contact.html#faq" data-link="faq">Common questions</a
+        ><a href="speaking.html#enquire" data-link="enquire">Speaking enquiry</a
+        ><a href="about.html#approach" data-link="approach">The approach</a></template
+      >
+    </div>
+  </body>
+</html>
